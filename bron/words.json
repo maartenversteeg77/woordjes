@@ -1318,5 +1318,115 @@
     "meteen"
    ]
   ]
+ },
+ "9.A": {
+  "expected": 26,
+  "odd": 0,
+  "pairs": [
+   [
+    "fluvius",
+    "rivier"
+   ],
+   [
+    "transeo (transire)",
+    "(1.) overgaan / oversteken / (2.) voorbijgaan (van tijd)"
+   ],
+   [
+    "sustuli",
+    "perf. van tollo (tollĕre)"
+   ],
+   [
+    "tollo (tollĕre)",
+    "(1.) optillen / oppakken / (2.) wegnemen"
+   ],
+   [
+    "coepi",
+    "(perf.) ik ben begonnen / ik begon"
+   ],
+   [
+    "finxi",
+    "perf. van fingo (fingĕre)"
+   ],
+   [
+    "fingo (fingĕre)",
+    "(1.) vormen / (2.) verzinnen"
+   ],
+   [
+    "secum",
+    "met/bij zichzelf (= cum se)"
+   ],
+   [
+    "feci",
+    "perf. van facio (facĕre)"
+   ],
+   [
+    "facio (facĕre)",
+    "(1.) maken / (2.) doen"
+   ],
+   [
+    "spiritus",
+    "(1.) adem / (2.) geest"
+   ],
+   [
+    "facilis / -is / -e (facilis)",
+    "gemakkelijk"
+   ],
+   [
+    "prohibeo (prohibēre)",
+    "verhinderen"
+   ],
+   [
+    "surrexi",
+    "perf. van surgo (surgĕre)"
+   ],
+   [
+    "surgo (surgĕre)",
+    "zich oprichten / opstaan"
+   ],
+   [
+    "tellus / telluris (v)",
+    "aarde"
+   ],
+   [
+    "corpus / corporis (o)",
+    "lichaam"
+   ],
+   [
+    "praebeo (praebēre)",
+    "verschaffen / aanbieden"
+   ],
+   [
+    "iudex / iudicis (m)",
+    "rechter"
+   ],
+   [
+    "videtur",
+    "(hij/zij/het) schijnt"
+   ],
+   [
+    "iudico (iudicare)",
+    "oordelen"
+   ],
+   [
+    "quoniam",
+    "aangezien / omdat"
+   ],
+   [
+    "primus / -a / -um",
+    "eerste"
+   ],
+   [
+    "possideo (possidēre)",
+    "bezitten"
+   ],
+   [
+    "voco (vocare)",
+    "(1.) roepen / (2.) noemen"
+   ],
+   [
+    "humus (v)",
+    "grond"
+   ]
+  ]
  }
 }
