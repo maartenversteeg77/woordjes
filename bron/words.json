@@ -1428,5 +1428,169 @@
     "grond"
    ]
   ]
+ },
+ "10.A": {
+  "expected": 26,
+  "odd": 0,
+  "pairs": [
+   [
+    "decem",
+    "(onverbuigbaar) tien"
+   ],
+   [
+    "annus",
+    "jaar"
+   ],
+   [
+    "magnitudo / magnitudinis (v)",
+    "grootte / omvang"
+   ],
+   [
+    "scripsi",
+    "perf. van scribo (scribĕre)"
+   ],
+   [
+    "scribo",
+    "(scribĕre) schrijven"
+   ],
+   [
+    "transtuli",
+    "perf. van transfero (transferre)"
+   ],
+   [
+    "transfero (transferre)",
+    "overbrengen / overdragen"
+   ],
+   [
+    "abii",
+    "perf. van abeo (abire)"
+   ],
+   [
+    "abeo (abire)",
+    "weggaan"
+   ],
+   [
+    "arx / arcis (v)",
+    "burcht"
+   ],
+   [
+    "impero (imperare) (+ dat.)",
+    "(1.) bevelen (aan) / (2.) heersen (over)"
+   ],
+   [
+    "vates / vatis (m/v)",
+    "(1.) waarzegger / (2.) dichter"
+   ],
+   [
+    "statuo (statuĕre)",
+    "(1.) plaatsen / (2.) besluiten"
+   ],
+   [
+    "atque",
+    "en"
+   ],
+   [
+    "exii",
+    "perf. van exeo (exire)"
+   ],
+   [
+    "exeo (exire)",
+    "gaan uit / weggaan"
+   ],
+   [
+    "porta",
+    "poort"
+   ],
+   [
+    "custos / custodis (m)",
+    "bewaker"
+   ],
+   [
+    "occidi",
+    "perf. van occido (occidĕre)"
+   ],
+   [
+    "occido (occidĕre)",
+    "doden"
+   ],
+   [
+    "socius",
+    "(1.) bondgenoot / (2.) makker"
+   ],
+   [
+    "recepi",
+    "perf. van recipio (recipĕre)"
+   ],
+   [
+    "recipio (recipĕre)",
+    "(1.) terugkrijgen / (2.) ontvangen"
+   ],
+   [
+    "constat + AcI",
+    "het staat vast dat"
+   ],
+   [
+    "fama",
+    "(1.) gerucht / verhaal / (2.) reputatie"
+   ],
+   [
+    "scio (scire)",
+    "weten"
+   ]
+  ]
+ },
+ "10.B": {
+  "expected": 12,
+  "odd": 0,
+  "pairs": [
+   [
+    "cresco (crescĕre)",
+    "groeien"
+   ],
+   [
+    "parens / parentis (m/v)",
+    "ouder (vader/moeder)"
+   ],
+   [
+    "durus / -a / -um",
+    "(1.) hard / (2.) moeilijk"
+   ],
+   [
+    "mitis / -is / -e (mitis)",
+    "(1.) zacht / (2.) vriendelijk"
+   ],
+   [
+    "opto (optare)",
+    "wensen"
+   ],
+   [
+    "parvus / -a / -um",
+    "klein"
+   ],
+   [
+    "satis",
+    "voldoende"
+   ],
+   [
+    "regnum",
+    "(1.) rijk / (2.) heerschappij"
+   ],
+   [
+    "coniunx / coniugis (m/v)",
+    "(1.) echtgenote / vrouw / (2.) echtgenoot / man"
+   ],
+   [
+    "regius / -a / -um",
+    "koninklijk"
+   ],
+   [
+    "vultus",
+    "gezicht"
+   ],
+   [
+    "se (acc.)",
+    "(1.) zich / (2.) hij/zij (ev.) / zij (mv.) (in AcI)"
+   ]
+  ]
  }
 }

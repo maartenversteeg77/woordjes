@@ -110,9 +110,9 @@ function judge(input, vars, others, strict) {
     if (d < bd) { bd = d; best = v; }
   });
   if (best !== null && bd <= tolerance(best.length)) return { r: 'spelling', best: best };
-  // Duits: goed woord maar zonder lidwoord -> telt als bijna goed
+  // Duits en Frans: goed woord maar zonder lidwoord -> telt als bijna goed
   if (STRICT) for (var k = 0; k < vars.length; k++) {
-    var m = /^(der|die|das) (.+)$/.exec(vars[k]);
+    var m = /^(der|die|das|le|la|les|l|un|une) (.+)$/.exec(vars[k]);
     if (m && m[2] === n) return { r: 'spelling', best: vars[k] };
   }
   return { r: 'wrong' };
