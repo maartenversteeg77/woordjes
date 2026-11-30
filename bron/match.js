@@ -78,6 +78,7 @@ function variantsOf(nl, strict) {
       set[n] = true;
       if (!STRICT) { var na = n.replace(/^(de|het|een) /, ''); if (na && na !== n) set[na] = true; }
       if (/^perf /.test(n)) set['perfectum ' + n.slice(5)] = true;
+      if (STRICT && /^to ./.test(n)) set[n.slice(3)] = true; // Engels: 'to' voor een werkwoord mag weg
     });
   });
   return Object.keys(set);
