@@ -1,5 +1,5 @@
 {
-  "bron": "Les 3 · Herakles",
+  "bron": "Pallas · les 3 en 4",
   "woorden": {
     "3A": [
       [
@@ -121,6 +121,112 @@
       [
         "γάρ",
         "want"
+      ]
+    ],
+    "4A": [
+      [
+        "ὁ φίλος",
+        "vriend"
+      ],
+      [
+        "ἐνταῦθα",
+        "daar"
+      ],
+      [
+        "μέγας / μεγάλη / μέγα",
+        "groot"
+      ],
+      [
+        "δεινός / δεινή / δεινόν",
+        "verschrikkelijk / geducht"
+      ],
+      [
+        "φοβερός / φοβερά / φοβερόν",
+        "angstaanjagend"
+      ],
+      [
+        "μέν",
+        "onvertaald / blijft onvertaald (kondigt een tweede zin aan, die met δέ begint)"
+      ],
+      [
+        "ἡ κεφαλή",
+        "hoofd / kop"
+      ],
+      [
+        "θνητός",
+        "sterfelijk"
+      ],
+      [
+        "ἀθάνατος",
+        "onsterfelijk"
+      ],
+      [
+        "ζητεῖ",
+        "(hij) zoekt"
+      ],
+      [
+        "εὑρίσκει",
+        "(hij) vindt / ontdekt / treft aan"
+      ],
+      [
+        "μακρός / μακρά / μακρόν",
+        "lang"
+      ],
+      [
+        "ἔπειτα",
+        "daarna"
+      ],
+      [
+        "μία",
+        "één (vrouwelijk)"
+      ],
+      [
+        "οὐδέν",
+        "niets"
+      ]
+    ],
+    "4B": [
+      [
+        "τί...;",
+        "wat? / waarom?"
+      ],
+      [
+        "πρῶτον μὲν... / ἔπειτα δέ",
+        "eerst... / daarna"
+      ],
+      [
+        "ἀποκτείνει",
+        "(hij) doodt"
+      ],
+      [
+        "καλεῖ",
+        "(hij) roept"
+      ]
+    ],
+    "4C": [
+      [
+        "κρύπτει",
+        "(hij) verbergt"
+      ],
+      [
+        "νέος / νέα / νέον",
+        "nieuw / jong"
+      ],
+      [
+        "ἄλλος / ἄλλη / ἄλλο",
+        "ander"
+      ],
+      [
+        "ἕκαστος / ἑκάστη / ἕκαστον",
+        "ieder"
+      ],
+      [
+        "αὐτίκα",
+        "meteen / onmiddellijk"
+      ],
+      [
+        "ἡ πέτρα",
+        "rots / rotsblok"
       ]
     ]
   },
