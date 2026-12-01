@@ -13,8 +13,10 @@ Z=json.load(open(os.path.join(B,'zinnen.json'),encoding='utf8'))
 zinnen=[{'id':ch,'naam':ch,'zinnen':Z[ch]} for ch in sorted(Z, key=kl)]
 D=json.load(open(os.path.join(B,'duits.json'),encoding='utf8'))
 ko=lambda c:[int(x) for x in c.split('.')]
-DL=[{'id':c,'naam':c,'woorden':D['woorden'][c]} for c in sorted(D['woorden'],key=ko) if D['woorden'][c]]
-DZ=[{'id':c,'naam':c,'zinnen':D['zinnen'][c]} for c in sorted(D['zinnen'],key=ko) if D['zinnen'][c]]
+# Kapitel 4 houdt zijn oude id's (voortgang blijft); Kapitel 5 krijgt het voorvoegsel K5-
+DL=[{'id':c,'naam':'K4 · '+c,'woorden':D['woorden'][c]} for c in sorted(D['woorden'],key=ko) if D['woorden'][c]]
+DL+=[{'id':'K5-'+c,'naam':'K5 · '+c,'woorden':D['kapitel5'][c]} for c in sorted(D['kapitel5'],key=ko)]
+DZ=[{'id':c,'naam':'K4 · '+c,'zinnen':D['zinnen'][c]} for c in sorted(D['zinnen'],key=ko) if D['zinnen'][c]]
 F=json.load(open(os.path.join(B,'frans.json'),encoding='utf8'))
 FL=[{'id':c,'naam':c,'woorden':[[a,FIXB.get((c,a),b)] for a,b in F['woorden'][c]]} for c in sorted(F['woorden'],key=ko)]
 HD=['Typ bij een zelfstandig naamwoord het lidwoord erbij: <em>die Gurke</em>, niet alleen <em>Gurke</em>. Zonder lidwoord komt het woord bij Verkeerd gespeld. Het meervoud hoeft niet.','Umlauts tellen mee: <em>kalter</em> in plaats van <em>kälter</em> is verkeerd gespeld. Geen umlaut op je toetsenbord? Typ <em>ae</em>, <em>oe</em>, <em>ue</em> of <em>ss</em>: <em>kaelter</em> en <em>dreissigste</em> zijn goed.']
@@ -29,7 +31,7 @@ GL=[{'id':c,'naam':c,'woorden':G['woorden'][c]} for c in sorted(G['woorden'])]
 GZ=[{'id':c,'naam':c,'zinnen':G['zinnen'][c]} for c in sorted(G['zinnen'])]
 data={'latijn':{'naam':'Latijn','bron':'Minerva deel 1, 1/2/3 vwo','lijsten':lijsten,'zinnen':zinnen,'voorrang':['2.A|'+w[0] for w in EXTRA.get('2.A',[])]},
       'grieks':{'naam':'Grieks','bron':G['bron'],'code':'grc','eenheid':'Tekst','eenheden':'Teksten','lijsten':GL,'zinnen':GZ,'naamvallen':G['naamvallen']},
-      'duits':{'naam':'Duits','bron':'Na Klar! 1/2 vwo, 5e editie · Kapitel 4: Wien','code':'de','eenheid':'Lektion','eenheden':'Lektionen','richting':True,'hulp':HD,'lijsten':DL,'zinnen':DZ},'frans':{'naam':'Frans','bron':F['bron'],'code':'fr','richting':True,'hulp':HF,'lijsten':FL},'engels':{'naam':'Engels','bron':E['bron'],'code':'en','richting':True,'hulp':HE,'lijsten':EL}}
+      'duits':{'naam':'Duits','bron':'Na Klar! 1/2 vwo, 5e editie · Kapitel 4: Wien en Kapitel 5: Köln','code':'de','eenheid':'Lektion','eenheden':'Lektionen','richting':True,'hulp':HD,'lijsten':DL,'zinnen':DZ},'frans':{'naam':'Frans','bron':F['bron'],'code':'fr','richting':True,'hulp':HF,'lijsten':FL},'engels':{'naam':'Engels','bron':E['bron'],'code':'en','richting':True,'hulp':HE,'lijsten':EL}}
 t=open(os.path.join(B,'template.html'),encoding='utf8').read()
 t=t.replace('/*DATA*/',json.dumps(data,ensure_ascii=False)).replace('/*MATCH*/',open(os.path.join(B,'match.js'),encoding='utf8').read())
 t=t.replace("esc(w.chn) + '</span></div>'","eenh() + ' ' + esc(w.chn) + '</span></div>'",1)
